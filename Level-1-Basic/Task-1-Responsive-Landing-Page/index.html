@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CodeKids - A fun and creative way for kids to learn programming.">
+
+    <title>CodeKids | Learn Coding</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Code<span>Kids.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks"
+            >
+                <svg viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round">
+                    <path d="M4 7h16M4 12h16M4 17h16"/>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li>
+                    <a href="#contact" class="nav-btn">Get Started</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="tag">LEARN • CREATE • PLAY</span>
+
+                    <h1>
+                        Start Your Coding
+                        <span>Adventure!</span>
+                    </h1>
+
+                    <p>
+                        Discover the world of programming through
+                        fun lessons, creative projects, and exciting
+                        challenges designed for kids.
+                    </p>
+
+                    <a href="#features" class="primary-btn">
+                        Explore Courses
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <div class="code-card">
+
+                        <!-- Main Coding Icon -->
+                        <div class="code-icon">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor" stroke-width="1.5"
+                                 stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="13" rx="2"/>
+                                <path d="M8 21h8"/>
+                                <path d="M12 17v4"/>
+                                <path d="m10 9-2 2 2 2"/>
+                                <path d="m14 9 2 2-2 2"/>
+                            </svg>
+                        </div>
+
+                        <h3>Hello, Future Developer!</h3>
+                        <p>Learning to code is fun.</p>
+
+                        <div class="code-lines">
+                            <span>const future = "Amazing";</span>
+                            <span>console.log(future);</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="tag">WHY CODEKIDS?</span>
+                    <h2>Learning Made Fun</h2>
+                    <p>
+                        Everything kids need to start their coding journey.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+
+                    <!-- Feature 1 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon purple">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor" stroke-width="1.7"
+                                 stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M6 11h4"/>
+                                <path d="M8 9v4"/>
+                                <path d="M15 10h.01"/>
+                                <path d="M18 12h.01"/>
+                                <path d="M7 6h10a4 4 0 0 1 3.8 5.2l-1.2 4
+                                         a2 2 0 0 1-3.3 1l-2.1-1.7h-4.4l-2.1 1.7
+                                         a2 2 0 0 1-3.3-1l-1.2-4A4 4 0 0 1 7 6Z"/>
+                            </svg>
+                        </div>
+
+                        <h3>Learn Through Games</h3>
+
+                        <p>
+                            Enjoy interactive lessons and fun coding
+                            challenges while learning.
+                        </p>
+
+                    </article>
+
+                    <!-- Feature 2 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon yellow">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor" stroke-width="1.7"
+                                 stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m8 8-4 4 4 4"/>
+                                <path d="m16 8 4 4-4 4"/>
+                                <path d="m14 4-4 16"/>
+                            </svg>
+                        </div>
+
+                        <h3>Build Real Projects</h3>
+
+                        <p>
+                            Turn creative ideas into real projects
+                            and develop problem-solving skills.
+                        </p>
+
+                    </article>
+
+                    <!-- Feature 3 -->
+                    <article class="feature-card">
+
+                        <div class="feature-icon green">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke="currentColor" stroke-width="1.7"
+                                 stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M12 7v5l3 2"/>
+                            </svg>
+                        </div>
+
+                        <h3>Learn at Your Pace</h3>
+
+                        <p>
+                            Follow a friendly learning path designed
+                            for beginners.
+                        </p>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container about-content">
+
+                <div>
+                    <span class="tag">ABOUT US</span>
+                    <h2>Every Child Can Be a Creator.</h2>
+                </div>
+
+                <p>
+                    At CodeKids, we believe programming should be
+                    accessible and enjoyable for every child.
+                    Our mission is to inspire the next generation
+                    of creative thinkers and problem solvers.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="cta section" id="contact">
+            <div class="container">
+
+                <h2>Ready to Start Your Journey?</h2>
+
+                <p>
+                    Let's make something amazing together!
+                </p>
+
+                <a href="mailto:hello@codekids.com" class="cta-btn">
+                    Join Us Today
+                    <span aria-hidden="true">→</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                Code<span>Kids.</span>
+            </a>
+
+            <p>
+                © <span id="year"></span> CodeKids. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
