@@ -1,0 +1,237 @@
+
+/* General Styles */
+:root {
+    --primary: #6956e8;
+    --primary-dark: #5743d1;
+    --text-dark: #202044;
+    --text-light: #686880;
+    --background: #f8f7ff;
+    --white: #ffffff;
+    --error: #e5484d;
+    --success: #16865b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+.navbar {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--text-dark);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.back-link {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Main Container */
+.main-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+/* Registration Card */
+.form-card {
+    width: 100%;
+    max-width: 460px;
+    background: var(--white);
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(32, 32, 68, 0.07);
+}
+
+/* Form Header */
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+    background: #efedff;
+    color: var(--primary);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.form-header h1 {
+    font-size: 24px;
+    margin-bottom: 9px;
+}
+
+.form-header p {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Form Fields */
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dedeea;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(105, 86, 232, 0.1);
+}
+
+.form-group input.invalid {
+    border-color: var(--error);
+}
+
+.form-group input.valid {
+    border-color: var(--success);
+}
+
+.error-message {
+    display: block;
+    color: var(--error);
+    font-size: 12px;
+    margin-top: 6px;
+    min-height: 14px;
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Success Message */
+.success-message {
+    display: none;
+    margin-top: 18px;
+    padding: 13px;
+    background: #eaf8f0;
+    color: var(--success);
+    border-radius: 9px;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.success-message.show {
+    display: block;
+}
+
+/* Login Text */
+.login-text {
+    margin-top: 23px;
+    text-align: center;
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.login-text a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--text-light);
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .form-card {
+        padding: 25px 20px;
+    }
+
+    .form-header h1 {
+        font-size: 21px;
+    }
+
+    .main-container {
+        padding: 20px 14px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
